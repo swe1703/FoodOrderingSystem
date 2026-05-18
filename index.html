@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Ordering System</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Food Ordering System</h1>
+
+    <div class="section">
+      <h2>SELECT FOOD</h2>
+      <label for="food-select">Choose an item :</label>
+      <select id="food-select">
+        <option value="">-- Select a food item --</option>
+      </select>
+      <button id="place-order-btn">Place Order</button>
+    </div>
+
+    <div class="section hidden" id="order-section">
+      <h2>ORDER DETAILS</h2>
+      <div id="order-details"></div>
+      <button id="pay-btn" disabled>Pay Now</button>
+    </div>
+
+    <div class="section hidden" id="tracking-section">
+      <h2>DELIVERY STATUS</h2>
+      <p id="status-text"></p>
+    </div>
+
+    <p id="message-box" class="hidden"></p> 
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
